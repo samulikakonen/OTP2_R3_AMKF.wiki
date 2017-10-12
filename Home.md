@@ -4,5 +4,5 @@ Welcome to the AMKF wiki!
 
 Täällä ei ole mitään koska mikko on homo
 
-> voi vitun mikko
-
+> _Voi vitun Mikko_
+- Smuli
