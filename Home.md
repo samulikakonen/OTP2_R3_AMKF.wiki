@@ -1,4 +1,4 @@
-### HÖHÖ
+### AMKF projekti
 
 Welcome to the AMKF wiki!
 
