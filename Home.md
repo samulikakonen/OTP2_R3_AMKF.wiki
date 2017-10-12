@@ -1,4 +1,4 @@
-#HÖHÖ
+# HÖHÖ
 
 Welcome to the AMKF wiki!
 
