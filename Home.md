@@ -1,13 +1,13 @@
 ### AMKF - Ammattikorkeakoulu Finder
 
-Etkö tiedä mitä tehdä lukion/ammattikoulun jälkeen?
+Etkö tiedä mitä opiskella lukion/ammattikoulun jälkeen?
 
 **> En gyl tiiä**
 _- Joku heepo_
 
 Ei hätää!
 
-Ratkaisu ongelmaan on amkf. Meidän ohjelmaa käyttettyäsi tiädät mitä haluat tehdä!
+Ratkaisu ongelmaan on amkf. Meidän ohjelmaa käyttettyäsi tiädät kaiken Suomen kouluista!
 
 **> Okka sit**
 _- Sama heepo ku äske_
