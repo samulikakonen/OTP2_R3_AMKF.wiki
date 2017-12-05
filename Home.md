@@ -10,4 +10,4 @@ Ei hätää!
 Ratkaisu ongelmaan on amkf. Meidän ohjelmaa käyttettyäsi tiädät mitä haluat tehdä!
 
 > Okka sit
-- Sama heepo ku äske
+_- Sama heepo ku äske_
