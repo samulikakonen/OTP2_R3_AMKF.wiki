@@ -7,7 +7,7 @@ _- Joku heepo_
 
 Ei hätää!
 
-Ratkaisu ongelmaan on amkf. Meidän ohjelmaa käyttettyäsi tiädät kaiken Suomen kouluista!
+Ratkaisu onkelmaan on amkf. Meidän ohjelmaa käyttettyäsi tiädät kaiken Suomen kouluista!
 
 **> Okka sit**
 _- Sama heepo ku äske_
