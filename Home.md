@@ -1,9 +1,9 @@
 ### AMKF - Ammattikorkeakoulu Finder
 
-Etkö teidä mitä tehdä lukion/ammattikoulun jälkeen?
+Etkö tiedä mitä tehdä lukion/ammattikoulun jälkeen?
 
 > En gyl tiiä
-- Joku heepo
+_- Joku heepo_
 
 Ei hätää!
 
